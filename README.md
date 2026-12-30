@@ -1,8 +1,6 @@
 Hi, I'm Aditya Yadav
 
-👀 I'm interested in Agentic AI, Deep Learning, Systems Engineering and Quantitative Finance.
-
-🌱 I'm currently building LLM systems and full-stack applications at IIT Guwahati.
+👀 I'm interested in Agentic AI, Deep Learning and Systems Engineering.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-yadav-4185a6374">
